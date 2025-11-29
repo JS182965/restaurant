@@ -6,7 +6,7 @@ służy
 ## 2. Główne Funkcjonalności (MVP)
 Lista wymagań, które powinno zawierać MVP:
 - [ ] Rejestracja i autoryzacja użytkowników
-- [ ] Podstawowa logika biznesowa
+- [x] Podstawowa logika biznesowa
 - [ ] Eksport/Import danych
 - [x] Inicjalizacja repozytorium i środowiska pracy
 ## 3. Stos Technologiczny
